@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <table border style="border: 1px solid grey;">
+        <tr>
+            <td>
+            <b>Property name</b>
+            </td>
+            <td>
+            <b>Value</b>
+            </td>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td id="name_value"></td>
+        </tr>
+        <tr>
+            <td>Age</td>
+            <td id="age_value"></td>
+        </tr>
+        <tr>
+            <td>Grade</td>
+            <td id="grade_value"></td>
+        </tr>
+    </table>
+    <script>
+        var person={
+            name: "Inji", age: 13, grade: 8
+        }
+        document.getElementById("name_value").innerHTML = person.name
+        document.getElementById("age_value").innerHTML = person.age
+        document.getElementById("grade_value").innerHTML = person.grade
+    </script>
+</body>
+</html>
